@@ -864,6 +864,7 @@
       ],
       "kindKey": "VIDEO",
       "layout": "vertical",
+      "hero": "image",
       "slot": "UMMC TENNIS CHAMPIONSHIP",
       "thumb": "assets/thumbs/ummc-tennis-championship.jpg",
       "thumbRatio": "506/900",

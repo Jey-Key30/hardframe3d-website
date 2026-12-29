@@ -1370,11 +1370,12 @@ function renderProject(p) {
   root.innerHTML = "";
   const mode = p.layout || "render", all = p.media || [];
   const first = t => all.find(m => m.t === t && (m.src || m.videoId));
-  const pick = mode === "vertical" ? first("video") || first("image")
+  const pick = p.hero === "image" ? first("image") || first("video")
+    : mode === "vertical" ? first("video") || first("image")
     : mode === "video" ? first("video") || first("youtube") || first("image")
     : first("image") || first("video");
   const ytAny = all.find(m => m.t === "youtube" && (m.videoId || m.url));
-  const ytOver = mode === "vertical" && pick && pick.t !== "video" ? ytAny : null;   // no local clip: the frame links out to YouTube
+  const ytOver = mode === "vertical" && pick && pick.t !== "video" && !first("video") ? ytAny : null;   // no local clip: the frame links out to YouTube
   const rest = mode === "render" ? all.slice() : all.filter(m => m !== pick && m !== ytOver);   // render: hero frame repeats in the gallery
   rest.sort((a, z) => (a.t === "youtube") - (z.t === "youtube"));   // YouTube links always close the strip
   const asUrl = p.artstationUrl;   // cases that never went to ArtStation get no link
