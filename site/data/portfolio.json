@@ -866,7 +866,7 @@
       "layout": "vertical",
       "slot": "UMMC TENNIS CHAMPIONSHIP",
       "thumb": "assets/thumbs/ummc-tennis-championship.jpg",
-      "thumbRatio": "507/900",
+      "thumbRatio": "506/900",
       "artstationUrl": "https://www.artstation.com/artwork/K35keW",
       "summary": "Forecasters warn: precipitation in the form of ping-pong balls is possible!\n\nA FOOH-style CGI video for the team championship of the Russian Table Tennis Federation (FNTR) hosted by UMMC. A commercial project done through the moskvin.pro creative production, for the social media of the UMMC table tennis community.\n\nIn the video, giant ping-pong balls with the championship logo lie scattered across the car park by the UMMC Palace of Sports, and a truck brings in a giant paddle that slides off onto the asphalt.",
       "summary_ru": "Синоптики предупреждают: возможны осадки в виде мячиков для пинг-понга!\n\nCGI-ролик в формате FOOH для командного чемпионата ФНТР по настольному теннису, который проводила УГМК. Коммерческий проект, сделанный через креативный продакшн moskvin.pro, — для соцсетей теннисного сообщества УГМК.\n\nВ ролике на парковке у Дворца спорта УГМК разбросаны гигантские мячи для пинг-понга с логотипом чемпионата, а грузовик привозит огромную ракетку, и она съезжает на асфальт.",
@@ -892,12 +892,12 @@
       "media": [
         {
           "t": "image",
-          "label": "RENDER 01",
+          "label": "M06",
           "alt": {
-            "en": "A truck carrying a giant table tennis paddle among huge ping-pong balls in a car park",
-            "ru": "Грузовик с гигантской ракеткой для настольного тенниса среди огромных мячей на парковке"
+            "en": "Cover for UMMC Tennis Championship showing the event title below a giant paddle and oversized balls",
+            "ru": "Обложка UMMC Tennis Championship: название чемпионата под гигантской ракеткой и большими мячами"
           },
-          "ratio": "510/905",
+          "ratio": "900/1600",
           "src": "assets/gallery/ummc-tennis-championship/01.jpg",
           "sm": "assets/gallery/ummc-tennis-championship/sm/01.jpg"
         },

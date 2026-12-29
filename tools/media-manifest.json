@@ -2379,12 +2379,12 @@
       "src": "6a4c44c1a7cc36f2"
     },
     "assets/gallery/ummc-tennis-championship/01.avif": {
-      "src": "23b9e7226a5d1ac8"
+      "src": "979932b2ae54971a"
     },
     "assets/gallery/ummc-tennis-championship/01.jpg": {
-      "src": "23b9e7226a5d1ac8",
-      "w": 510,
-      "h": 905
+      "src": "979932b2ae54971a",
+      "w": 900,
+      "h": 1600
     },
     "assets/gallery/ummc-tennis-championship/01.mp4": {
       "src": "b9a2c4389db2464c",
@@ -2392,7 +2392,7 @@
       "h": 1920
     },
     "assets/gallery/ummc-tennis-championship/01.webp": {
-      "src": "23b9e7226a5d1ac8"
+      "src": "979932b2ae54971a"
     },
     "assets/gallery/ummc-tennis-championship/poster/01.jpg": {
       "src": "b9a2c4389db2464c",
@@ -2400,16 +2400,16 @@
       "h": 1280
     },
     "assets/gallery/ummc-tennis-championship/sm/01.avif": {
-      "src": "2d954c240f993c60"
+      "src": "912862886ab9c4cd"
     },
     "assets/gallery/ummc-tennis-championship/sm/01.jpg": {
-      "src": "23b9e7226a5d1ac8"
+      "src": "979932b2ae54971a"
     },
     "assets/gallery/ummc-tennis-championship/sm/01.mp4": {
       "src": "b9a2c4389db2464c"
     },
     "assets/gallery/ummc-tennis-championship/sm/01.webp": {
-      "src": "2d954c240f993c60"
+      "src": "912862886ab9c4cd"
     },
     "assets/gallery/usmu-campus/01.avif": {
       "src": "53d837024f00fca5"
@@ -2761,15 +2761,15 @@
       "src": "25c5c0826a95a184"
     },
     "assets/thumbs/ummc-tennis-championship.avif": {
-      "src": "c04b7972bfda5f95"
+      "src": "d0b53f8e7dbe6d60"
     },
     "assets/thumbs/ummc-tennis-championship.jpg": {
-      "src": "23b9e7226a5d1ac8",
-      "w": 507,
+      "src": "979932b2ae54971a",
+      "w": 506,
       "h": 900
     },
     "assets/thumbs/ummc-tennis-championship.webp": {
-      "src": "c04b7972bfda5f95"
+      "src": "d0b53f8e7dbe6d60"
     },
     "assets/thumbs/usmu-campus.avif": {
       "src": "149419d269006ed0"
